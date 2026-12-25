@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "mahdis_excavator",
+  "version": "${version}",
+  "name": "Mahdi's Excavator",
+  "description": "A rideable tracked excavator that digs a 3x3 area.",
+  "authors": ["Mahdi"],
+  "license": "All-Rights-Reserved",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["dev.mahdi.excavator.ExcavatorMod"],
+    "client": ["dev.mahdi.excavator.client.ExcavatorClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "26.4.1",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
