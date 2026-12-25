@@ -41,7 +41,7 @@ public class ExcavatorRenderer extends EntityRenderer<ExcavatorEntity, Excavator
 	@Override
 	public void submit(ExcavatorRenderState state, PoseStack pose, SubmitNodeCollector collector, CameraRenderState camera) {
 		int light = state.lightCoords;
-		float swing = state.dig <= 0 ? 0 : Mth.sin(Mth.clamp(state.dig, 0, 1) * Mth.PI);
+		float swing = state.dig <= 0 ? 0 : Mth.sin(Math.clamp(state.dig, 0f, 1f) * Mth.PI);
 
 		pose.pushPose();
 		pose.mulPose(Axis.YP.rotationDegrees(-state.yaw));
